@@ -1,0 +1,40 @@
+ body {
+            font-family: Arial;
+            background: #f1f1f1;
+            padding: 20px;
+        }
+h1 {
+            text-align: center;
+        }
+form {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+        }
+.row {
+            margin-bottom: 10px;
+            display:flex;
+            aspect-ratio: 20/1;
+            gap: 10px;
+        }
+input[type="number"] {
+            width: 100%;
+            padding: 5px;
+        }
+.result {
+            text-align: center;
+            font-size: 1.2em;
+            margin-top: 20px;
+        }
+button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            font-size: 1em;
+        }
+    @media only screen and (max-width:770px) {
+        .row{
+            flex-direction: column;
+        }
+    }
